@@ -1,0 +1,15 @@
+models/
+loras/
+out/
+refs/
+ComfyUI/
+.venv*/
+minimax/comfy_models/
+minimax/comfy_user/
+minimax/input/
+__pycache__/
+*.log
+*.pid
+*.safetensors
+*.png
+*.jpg
